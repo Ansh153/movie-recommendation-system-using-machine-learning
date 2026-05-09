@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ movie.title }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page-title="{{ movie.title | e }}">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <main class="details-page">
+        <section class="details-card">
+            <img src="{{ movie.poster }}" alt="{{ movie.title }} poster" class="details-poster"
+                 onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+            <div class="details-text">
+                <h1>{{ movie.title }}</h1>
+                <p><b>Genre:</b> {{ movie.genre }}</p>
+                <p><b>Description:</b> {{ movie.description }}</p>
+                <p><b>Average Rating:</b> ⭐ {{ movie.rating }}</p>
+                <p><b>Movie Review:</b> {{ movie.review }}</p>
+                <a href="/" class="back-link">⬅ Back to Home</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Recommended Movies</h2>
+            <p class="section-subtitle">If you liked this one, you may also enjoy these</p>
+            <div class="container">
+                {% for rec in recommendations %}
+                <a class="card-link track-link" data-track-title="{{ rec.title }}" href="{{ url_for('movie_detail', title=rec.title) }}">
+                    <article class="card">
+                        <img src="{{ rec.poster }}" alt="{{ rec.title }} poster"
+                             onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+                        <div class="card-content">
+                            <h3>{{ rec.title }}</h3>
+                            <p class="genre">{{ rec.genre }}</p>
+                            <p class="rating">⭐ {{ rec.rating }}</p>
+                            <span class="button-like">View</span>
+                        </div>
+                    </article>
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+    <script>
+        function trackMovie(title) {
+            if (!title) return;
+            fetch("/track", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ title }),
+            }).catch(() => {});
+        }
+
+        // Read the current page title from a data attribute to keep this JS valid.
+        trackMovie(document.body.dataset.pageTitle);
+
+        document.querySelectorAll(".track-link").forEach((link) => {
+            link.addEventListener("click", function () {
+                trackMovie(this.dataset.trackTitle || "");
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+movieId,title,genre,description,poster,tmdb_poster,amazon_poster
+1,Inception,Sci-Fi,Dream invasion and heist technology,https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg,https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg,https://www.amazon.in/s?k=Inception+movie+poster
+2,Interstellar,Sci-Fi,Space travel to save humanity,https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg,https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg,https://www.amazon.in/s?k=Interstellar+movie+poster
+3,The Dark Knight,Action,Batman vs Joker crime battle,https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg,https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg,https://www.amazon.in/s?k=The+Dark+Knight+movie+poster
+4,Avengers Endgame,Action,Final battle against Thanos,https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg,https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg,https://www.amazon.in/s?k=Avengers+Endgame+movie+poster
+5,Spider-Man No Way Home,Action,Multiverse Spider-Man story,https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg,https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg,https://www.amazon.in/s?k=Spider-Man+No+Way+Home+movie+poster
+6,Titanic,Romance,Ship tragedy love story,https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg,https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg,https://www.amazon.in/s?k=Titanic+movie+poster
+7,3 Idiots,Comedy,College friendship story,https://image.tmdb.org/t/p/w500/66A9MqXOyVFCssoloscw79z8Tew.jpg,https://image.tmdb.org/t/p/w500/66A9MqXOyVFCssoloscw79z8Tew.jpg,https://www.amazon.in/s?k=3+Idiots+movie+poster
+8,Dangal,Sport,Wrestling daughters training,https://image.tmdb.org/t/p/w500/1fLZ7C8fG5KQ3pZs7p6qZ9b3m3v.jpg,https://image.tmdb.org/t/p/w500/1fLZ7C8fG5KQ3pZs7p6qZ9b3m3v.jpg,https://www.amazon.in/s?k=Dangal+movie+poster
+9,Bahubali,Action,Kingdom war epic,https://image.tmdb.org/t/p/w500/4PNg1DgO8qzqQ6xgZ8x8m7bY1p.jpg,https://image.tmdb.org/t/p/w500/4PNg1DgO8qzqQ6xgZ8x8m7bY1p.jpg,https://www.amazon.in/s?k=Bahubali+movie+poster
+10,PK,Comedy,Alien learns human life,https://image.tmdb.org/t/p/w500/2x4p9ZxGq9d1pZxYq8k3v3v3v3.jpg,https://image.tmdb.org/t/p/w500/2x4p9ZxGq9d1pZxYq8k3v3v3v3.jpg,https://www.amazon.in/s?k=PK+movie+poster
+11,Joker,Drama,Clown becomes villain,https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg,https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg,https://www.amazon.in/s?k=Joker+movie+poster
+12,The Matrix,Sci-Fi,Simulation reality world,https://image.tmdb.org/t/p/w500/aOIuZAjPaRIE6CMzbazvcHuHXDc.jpg,https://image.tmdb.org/t/p/w500/aOIuZAjPaRIE6CMzbazvcHuHXDc.jpg,https://www.amazon.in/s?k=The+Matrix+movie+poster
+13,Forrest Gump,Drama,Life journey of simple man,https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg,https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg,https://www.amazon.in/s?k=Forrest+Gump+movie+poster
+14,Gladiator,Action,Roman revenge story,https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg,https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg,https://www.amazon.in/s?k=Gladiator+movie+poster
+15,Iron Man,Action,Superhero armor invention,https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg,https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg,https://www.amazon.in/s?k=Iron+Man+movie+poster
+16,Black Panther,Action,Wakanda king protector,https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg,https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg,https://www.amazon.in/s?k=Black+Panther+movie+poster
+17,Avatar,Sci-Fi,Alien planet exploration,https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg,https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg,https://www.amazon.in/s?k=Avatar+movie+poster
+18,La La Land,Romance,Music love story,https://image.tmdb.org/t/p/w500/ylXCdC106IKiarftHkcacasaAcb.jpg,https://image.tmdb.org/t/p/w500/ylXCdC106IKiarftHkcacasaAcb.jpg,https://www.amazon.in/s?k=La+La+Land+movie+poster
+19,Shershaah,War,Indian soldier bravery story,https://image.tmdb.org/t/p/w500/7A2gCkWk8v7X9hZQq2m8.jpg,https://image.tmdb.org/t/p/w500/7A2gCkWk8v7X9hZQq2m8.jpg,https://www.amazon.in/s?k=Shershaah+movie+poster
+20,Drishyam,Thriller,Crime mystery protection,https://image.tmdb.org/t/p/w500/8hYl7pG7v5XzQq9m8k2.jpg,https://image.tmdb.org/t/p/w500/8hYl7pG7v5XzQq9m8k2.jpg,https://www.amazon.in/s?k=Drishyam+movie+poster
+21,Chhichhore,Comedy,Friendship college life,https://image.tmdb.org/t/p/w500/7m8v3k2q9p1x8.jpg,https://image.tmdb.org/t/p/w500/7m8v3k2q9p1x8.jpg,https://www.amazon.in/s?k=Chhichhore+movie+poster
+22,Raazi,Thriller,Spy undercover mission,https://image.tmdb.org/t/p/w500/6g9v3k2q8p1x7.jpg,https://image.tmdb.org/t/p/w500/6g9v3k2q8p1x7.jpg,https://www.amazon.in/s?k=Raazi+movie+poster
+23,The Conjuring,Horror,Haunted house investigation,https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg,https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg,https://www.amazon.in/s?k=The+Conjuring+movie+poster
+24,Annabelle,Horror,Haunted doll story,https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg,https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg,https://www.amazon.in/s?k=Annabelle+movie+poster
+25,It,Horror,Pennywise clown terror,https://image.tmdb.org/t/p/w500/9E2y5Q7W7zq8.jpg,https://image.tmdb.org/t/p/w500/9E2y5Q7W7zq8.jpg,https://www.amazon.in/s?k=It+movie+poster
+26,Fast and Furious 7,Action,Car racing crime story,https://image.tmdb.org/t/p/w500/ktofZ9HtrjSENTu1AFOH59JXtz2.jpg,https://image.tmdb.org/t/p/w500/ktofZ9HtrjSENTu1AFOH59JXtz2.jpg,https://www.amazon.in/s?k=Fast+and+Furious+7+movie+poster
+27,Fast and Furious 8,Action,Dom family betrayal,https://image.tmdb.org/t/p/w500/8gTFOJxvA1K.jpg,https://image.tmdb.org/t/p/w500/8gTFOJxvA1K.jpg,https://www.amazon.in/s?k=Fast+and+Furious+8+movie+poster
+28,John Wick,Action,Assassin revenge story,https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg,https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg,https://www.amazon.in/s?k=John+Wick+movie+poster
+29,John Wick 2,Action,Continued assassin war,https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg,https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg,https://www.amazon.in/s?k=John+Wick+2+movie+poster
+30,John Wick 3,Action,Excommunicado survival,https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg,https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg,https://www.amazon.in/s?k=John+Wick+3+movie+poster
+31,The Batman,Action,Dark detective Batman,https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg,https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg,https://www.amazon.in/s?k=The+Batman+movie+poster
+32,Man of Steel,Action,Superman origin story,https://image.tmdb.org/t/p/w500/7rIPjn5TUK04O25ZkMyHrGNPgLx.jpg,https://image.tmdb.org/t/p/w500/7rIPjn5TUK04O25ZkMyHrGNPgLx.jpg,https://www.amazon.in/s?k=Man+of+Steel+movie+poster
+33,Batman Begins,Action,Bruce Wayne origin,https://image.tmdb.org/t/p/w500/8RW2runSEc34IwKN2D1aPcJd2UL.jpg,https://image.tmdb.org/t/p/w500/8RW2runSEc34IwKN2D1aPcJd2UL.jpg,https://www.amazon.in/s?k=Batman+Begins+movie+poster
+34,The Prestige,Drama,Magician rivalry,https://image.tmdb.org/t/p/w500/5MXyQfz8xUP3dIFPTubhTsbFY6N.jpg,https://image.tmdb.org/t/p/w500/5MXyQfz8xUP3dIFPTubhTsbFY6N.jpg,https://www.amazon.in/s?k=The+Prestige+movie+poster
+35,Tenet,Sci-Fi,Time inversion war,https://image.tmdb.org/t/p/w500/k68nPLbIST6NP96JmTxmZijEvCA.jpg,https://image.tmdb.org/t/p/w500/k68nPLbIST6NP96JmTxmZijEvCA.jpg,https://www.amazon.in/s?k=Tenet+movie+poster
+36,Gravity,Sci-Fi,Survival in space,https://image.tmdb.org/t/p/w500/4pRXqT7wQmoH5sH6ZQp6Q.jpg,https://image.tmdb.org/t/p/w500/4pRXqT7wQmoH5sH6ZQp6Q.jpg,https://www.amazon.in/s?k=Gravity+movie+poster
+37,Gravity Falls Movie (Fan),Animation,Mystery adventure,https://via.placeholder.com/500x750?text=Gravity+Falls+Movie,,https://www.amazon.in/s?k=Gravity+Falls+Movie+%28Fan%29+movie+poster
+38,Up,Animation,Old man balloon journey,https://image.tmdb.org/t/p/w500/uqYx6z5Jz9q.jpg,https://image.tmdb.org/t/p/w500/uqYx6z5Jz9q.jpg,https://www.amazon.in/s?k=Up+movie+poster
+39,Toy Story 3,Animation,Toy friendship adventure,https://image.tmdb.org/t/p/w500/4cpGytCB0eqv8lOe9cjjh1CQr6I.jpg,https://image.tmdb.org/t/p/w500/4cpGytCB0eqv8lOe9cjjh1CQr6I.jpg,https://www.amazon.in/s?k=Toy+Story+3+movie+poster
+40,Finding Nemo,Animation,Lost fish adventure,https://image.tmdb.org/t/p/w500/8h0CG12OaGx.jpg,https://image.tmdb.org/t/p/w500/8h0CG12OaGx.jpg,https://www.amazon.in/s?k=Finding+Nemo+movie+poster
+41,Inside Out,Animation,Emotions inside mind,https://image.tmdb.org/t/p/w500/lRHE0vzf3oY.jpg,https://image.tmdb.org/t/p/w500/lRHE0vzf3oY.jpg,https://www.amazon.in/s?k=Inside+Out+movie+poster
+42,Coco,Animation,Music family story,https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg,https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg,https://www.amazon.in/s?k=Coco+movie+poster
+43,Zindagi Na Milegi Dobara,Drama,Life changing trip,https://via.placeholder.com/500x750?text=Zindagi+Na+Milegi+Dobara,,https://www.amazon.in/s?k=Zindagi+Na+Milegi+Dobara+movie+poster
+44,Taare Zameen Par,Drama,Child learning disability story,https://via.placeholder.com/500x750?text=Taare+Zameen+Par,,https://www.amazon.in/s?k=Taare+Zameen+Par+movie+poster
+45,Sanju,Biography,Actor life story,https://via.placeholder.com/500x750?text=Sanju,,https://www.amazon.in/s?k=Sanju+movie+poster
+46,Kesari,War,Sikh army bravery,https://via.placeholder.com/500x750?text=Kesari,,https://www.amazon.in/s?k=Kesari+movie+poster
+47,URI,War,Indian surgical strike,https://via.placeholder.com/500x750?text=URI,,https://www.amazon.in/s?k=URI+movie+poster
+48,KGF Chapter 1,Action,Rocky underworld rise,https://via.placeholder.com/500x750?text=KGF+Chapter+1,,https://www.amazon.in/s?k=KGF+Chapter+1+movie+poster
+49,KGF Chapter 2,Action,Rocky empire continuation,https://via.placeholder.com/500x750?text=KGF+Chapter+2,,https://www.amazon.in/s?k=KGF+Chapter+2+movie+poster
+50,Pirates of Caribbean,Action,Jack Sparrow adventure,https://via.placeholder.com/500x750?text=Pirates+of+Caribbean,,https://www.amazon.in/s?k=Pirates+of+Caribbean+movie+poster
+51,Doctor Strange,Action,Magic multiverse,https://via.placeholder.com/500x750?text=Doctor+Strange,,https://www.amazon.in/s?k=Doctor+Strange+movie+poster
+52,Thor Ragnarok,Action,God of thunder comedy,https://via.placeholder.com/500x750?text=Thor+Ragnarok,,https://www.amazon.in/s?k=Thor+Ragnarok+movie+poster
+53,Deadpool,Action,Antihero comedy action,https://via.placeholder.com/500x750?text=Deadpool,,https://www.amazon.in/s?k=Deadpool+movie+poster
+54,Wolverine,Action,X-Men origin,https://via.placeholder.com/500x750?text=Wolverine,,https://www.amazon.in/s?k=Wolverine+movie+poster
+55,X-Men Days of Future Past,Action,Mutant timeline war,https://via.placeholder.com/500x750?text=X-Men+Days+of+Future+Past,,https://www.amazon.in/s?k=X-Men+Days+of+Future+Past+movie+poster
+56,Harry Potter 1,Fantasy,Wizard school begins,https://via.placeholder.com/500x750?text=Harry+Potter+1,,https://www.amazon.in/s?k=Harry+Potter+1+movie+poster
+57,Harry Potter 2,Fantasy,Chamber secrets,https://via.placeholder.com/500x750?text=Harry+Potter+2,,https://www.amazon.in/s?k=Harry+Potter+2+movie+poster
+58,Harry Potter 3,Fantasy,Prisoner Azkaban,https://via.placeholder.com/500x750?text=Harry+Potter+3,,https://www.amazon.in/s?k=Harry+Potter+3+movie+poster
+59,Harry Potter 4,Fantasy,Triwizard tournament,https://via.placeholder.com/500x750?text=Harry+Potter+4,,https://www.amazon.in/s?k=Harry+Potter+4+movie+poster
+60,Harry Potter 5,Fantasy,Order Phoenix,https://via.placeholder.com/500x750?text=Harry+Potter+5,,https://www.amazon.in/s?k=Harry+Potter+5+movie+poster
+61,Gangs of Wasseypur,Crime,Multi-generation gang rivalry in Wasseypur,https://image.tmdb.org/t/p/w500/w1.jpg,https://image.tmdb.org/t/p/w500/w1.jpg,https://www.amazon.in/s?k=Gangs+of+Wasseypur+movie+poster
+62,Gangs of Wasseypur 2,Crime,Faizal Khan rises in the crime world,https://image.tmdb.org/t/p/w500/w2.jpg,https://image.tmdb.org/t/p/w500/w2.jpg,https://www.amazon.in/s?k=Gangs+of+Wasseypur+2+movie+poster
+63,Andhadhun,Thriller,A blind pianist gets trapped in a murder mystery,https://image.tmdb.org/t/p/w500/w3.jpg,https://image.tmdb.org/t/p/w500/w3.jpg,https://www.amazon.in/s?k=Andhadhun+movie+poster
+64,Article 15,Drama,A police officer confronts caste discrimination,https://image.tmdb.org/t/p/w500/w4.jpg,https://image.tmdb.org/t/p/w500/w4.jpg,https://www.amazon.in/s?k=Article+15+movie+poster
+65,Stree,Horror,A small town faces a mysterious female spirit,https://image.tmdb.org/t/p/w500/w5.jpg,https://image.tmdb.org/t/p/w500/w5.jpg,https://www.amazon.in/s?k=Stree+movie+poster
+66,Bhediya,Comedy,A man transforms into a werewolf in Arunachal,https://image.tmdb.org/t/p/w500/w6.jpg,https://image.tmdb.org/t/p/w500/w6.jpg,https://www.amazon.in/s?k=Bhediya+movie+poster
+67,Bhool Bhulaiyaa 2,Comedy,A fake godman handles a haunted mansion case,https://image.tmdb.org/t/p/w500/w7.jpg,https://image.tmdb.org/t/p/w500/w7.jpg,https://www.amazon.in/s?k=Bhool+Bhulaiyaa+2+movie+poster
+68,Drishyam 2,Thriller,Vijay protects his family from a reopened case,https://image.tmdb.org/t/p/w500/w8.jpg,https://image.tmdb.org/t/p/w500/w8.jpg,https://www.amazon.in/s?k=Drishyam+2+movie+poster
+69,Sholay,Action,Two ex-convicts fight a ruthless bandit,https://image.tmdb.org/t/p/w500/w9.jpg,https://image.tmdb.org/t/p/w500/w9.jpg,https://www.amazon.in/s?k=Sholay+movie+poster
+70,Deewaar,Drama,Two brothers choose opposite life paths,https://image.tmdb.org/t/p/w500/w10.jpg,https://image.tmdb.org/t/p/w500/w10.jpg,https://www.amazon.in/s?k=Deewaar+movie+poster
+71,Mughal-e-Azam,Drama,Prince Salim falls in love with a court dancer,https://image.tmdb.org/t/p/w500/w11.jpg,https://image.tmdb.org/t/p/w500/w11.jpg,https://www.amazon.in/s?k=Mughal-e-Azam+movie+poster
+72,Mother India,Drama,A village woman battles hardship to raise her sons,https://image.tmdb.org/t/p/w500/w12.jpg,https://image.tmdb.org/t/p/w500/w12.jpg,https://www.amazon.in/s?k=Mother+India+movie+poster
+73,Pakeezah,Romance,A courtesan seeks dignity and true love,https://image.tmdb.org/t/p/w500/w13.jpg,https://image.tmdb.org/t/p/w500/w13.jpg,https://www.amazon.in/s?k=Pakeezah+movie+poster
+74,Guide,Drama,A tour guide undergoes spiritual transformation,https://image.tmdb.org/t/p/w500/w14.jpg,https://image.tmdb.org/t/p/w500/w14.jpg,https://www.amazon.in/s?k=Guide+movie+poster
+75,Anand,Drama,A terminally ill man inspires everyone around him,https://image.tmdb.org/t/p/w500/w15.jpg,https://image.tmdb.org/t/p/w500/w15.jpg,https://www.amazon.in/s?k=Anand+movie+poster
+76,Amar Akbar Anthony,Comedy,Three brothers are raised in different faiths,https://image.tmdb.org/t/p/w500/w16.jpg,https://image.tmdb.org/t/p/w500/w16.jpg,https://www.amazon.in/s?k=Amar+Akbar+Anthony+movie+poster
+77,Lagaan,Sport,Villagers challenge British officers in cricket,https://image.tmdb.org/t/p/w500/w17.jpg,https://image.tmdb.org/t/p/w500/w17.jpg,https://www.amazon.in/s?k=Lagaan+movie+poster
+78,Swades,Drama,A NASA scientist returns to uplift his village,https://image.tmdb.org/t/p/w500/w18.jpg,https://image.tmdb.org/t/p/w500/w18.jpg,https://www.amazon.in/s?k=Swades+movie+poster
+79,Rang De Basanti,Drama,Friends are transformed by stories of freedom fighters,https://image.tmdb.org/t/p/w500/w19.jpg,https://image.tmdb.org/t/p/w500/w19.jpg,https://www.amazon.in/s?k=Rang+De+Basanti+movie+poster
+80,Chak De India,Sport,A former player coaches the women hockey team,https://image.tmdb.org/t/p/w500/w20.jpg,https://image.tmdb.org/t/p/w500/w20.jpg,https://www.amazon.in/s?k=Chak+De+India+movie+poster
+81,Kal Ho Naa Ho,Romance,A cheerful man changes the lives of friends,https://image.tmdb.org/t/p/w500/w21.jpg,https://image.tmdb.org/t/p/w500/w21.jpg,https://www.amazon.in/s?k=Kal+Ho+Naa+Ho+movie+poster
+82,Veer-Zaara,Romance,A cross-border love story spanning decades,https://image.tmdb.org/t/p/w500/w22.jpg,https://image.tmdb.org/t/p/w500/w22.jpg,https://www.amazon.in/s?k=Veer-Zaara+movie+poster
+83,Kabhi Khushi Kabhie Gham,Drama,Family conflicts and reunion in a rich household,https://image.tmdb.org/t/p/w500/w23.jpg,https://image.tmdb.org/t/p/w500/w23.jpg,https://www.amazon.in/s?k=Kabhi+Khushi+Kabhie+Gham+movie+poster
+84,Dil Chahta Hai,Comedy,Three friends navigate love and adulthood,https://image.tmdb.org/t/p/w500/w24.jpg,https://image.tmdb.org/t/p/w500/w24.jpg,https://www.amazon.in/s?k=Dil+Chahta+Hai+movie+poster
+85,ZNMD Road Trip,Drama,Three friends rediscover life on a road trip,https://image.tmdb.org/t/p/w500/w25.jpg,https://image.tmdb.org/t/p/w500/w25.jpg,https://www.amazon.in/s?k=ZNMD+Road+Trip+movie+poster
+86,Barfi,Romance,A deaf-mute man shares a unique love story,https://image.tmdb.org/t/p/w500/w26.jpg,https://image.tmdb.org/t/p/w500/w26.jpg,https://www.amazon.in/s?k=Barfi+movie+poster
+87,Rockstar,Drama,A troubled singer rises to fame through heartbreak,https://image.tmdb.org/t/p/w500/w27.jpg,https://image.tmdb.org/t/p/w500/w27.jpg,https://www.amazon.in/s?k=Rockstar+movie+poster
+88,Tamasha,Drama,A man rediscovers his true self and passion,https://image.tmdb.org/t/p/w500/w28.jpg,https://image.tmdb.org/t/p/w500/w28.jpg,https://www.amazon.in/s?k=Tamasha+movie+poster
+89,Highway,Drama,A kidnapped woman finds freedom on the road,https://image.tmdb.org/t/p/w500/w29.jpg,https://image.tmdb.org/t/p/w500/w29.jpg,https://www.amazon.in/s?k=Highway+movie+poster
+90,Queen,Comedy,A bride goes on honeymoon alone and transforms,https://image.tmdb.org/t/p/w500/w30.jpg,https://image.tmdb.org/t/p/w500/w30.jpg,https://www.amazon.in/s?k=Queen+movie+poster
+91,Tanu Weds Manu,Romance,A quirky couple navigates chaotic married life,https://image.tmdb.org/t/p/w500/w31.jpg,https://image.tmdb.org/t/p/w500/w31.jpg,https://www.amazon.in/s?k=Tanu+Weds+Manu+movie+poster
+92,Tanu Weds Manu Returns,Comedy,The couple faces a new challenge in marriage,https://image.tmdb.org/t/p/w500/w32.jpg,https://image.tmdb.org/t/p/w500/w32.jpg,https://www.amazon.in/s?k=Tanu+Weds+Manu+Returns+movie+poster
+93,Vicky Donor,Comedy,A young man becomes an unlikely sperm donor,https://image.tmdb.org/t/p/w500/w33.jpg,https://image.tmdb.org/t/p/w500/w33.jpg,https://www.amazon.in/s?k=Vicky+Donor+movie+poster
+94,Piku,Comedy,A daughter road trips with her stubborn father,https://image.tmdb.org/t/p/w500/w34.jpg,https://image.tmdb.org/t/p/w500/w34.jpg,https://www.amazon.in/s?k=Piku+movie+poster
+95,October,Drama,A hotel trainee stays beside a comatose colleague,https://image.tmdb.org/t/p/w500/w35.jpg,https://image.tmdb.org/t/p/w500/w35.jpg,https://www.amazon.in/s?k=October+movie+poster
+96,Badhaai Ho,Comedy,A middle-aged couple faces an unexpected pregnancy,https://image.tmdb.org/t/p/w500/w36.jpg,https://image.tmdb.org/t/p/w500/w36.jpg,https://www.amazon.in/s?k=Badhaai+Ho+movie+poster
+97,Dream Girl,Comedy,A man earns by imitating a female voice,https://image.tmdb.org/t/p/w500/w37.jpg,https://image.tmdb.org/t/p/w500/w37.jpg,https://www.amazon.in/s?k=Dream+Girl+movie+poster
+98,Ayushmann Khurrana Film,Comedy,An uplifting social comedy entertainer,https://image.tmdb.org/t/p/w500/w38.jpg,https://image.tmdb.org/t/p/w500/w38.jpg,https://www.amazon.in/s?k=Ayushmann+Khurrana+Film+movie+poster
+99,Dhoom,Action,Bikers and cops clash in high-speed chases,https://image.tmdb.org/t/p/w500/w39.jpg,https://image.tmdb.org/t/p/w500/w39.jpg,https://www.amazon.in/s?k=Dhoom+movie+poster
+100,Dhoom 2,Action,A master thief outsmarts the police,https://image.tmdb.org/t/p/w500/w40.jpg,https://image.tmdb.org/t/p/w500/w40.jpg,https://www.amazon.in/s?k=Dhoom+2+movie+poster
+101,Dhoom 3,Action,A circus performer seeks revenge through heists,https://image.tmdb.org/t/p/w500/w41.jpg,https://image.tmdb.org/t/p/w500/w41.jpg,https://www.amazon.in/s?k=Dhoom+3+movie+poster
+102,War,Action,An elite soldier hunts his former mentor,https://image.tmdb.org/t/p/w500/w42.jpg,https://image.tmdb.org/t/p/w500/w42.jpg,https://www.amazon.in/s?k=War+movie+poster
+103,Pathaan,Action,An exiled agent returns for a global mission,https://image.tmdb.org/t/p/w500/w43.jpg,https://image.tmdb.org/t/p/w500/w43.jpg,https://www.amazon.in/s?k=Pathaan+movie+poster
+104,Jawan,Action,A vigilante fights corruption with strategic strikes,https://image.tmdb.org/t/p/w500/w44.jpg,https://image.tmdb.org/t/p/w500/w44.jpg,https://www.amazon.in/s?k=Jawan+movie+poster
+105,Dunki,Drama,Friends attempt a risky migration journey,https://image.tmdb.org/t/p/w500/w45.jpg,https://image.tmdb.org/t/p/w500/w45.jpg,https://www.amazon.in/s?k=Dunki+movie+poster
+106,Animal,Action,A violent father-son conflict spirals out of control,https://image.tmdb.org/t/p/w500/w46.jpg,https://image.tmdb.org/t/p/w500/w46.jpg,https://www.amazon.in/s?k=Animal+movie+poster
+107,Brahmastra Part One Shiva,Fantasy,A young man discovers fire-based superpowers,https://image.tmdb.org/t/p/w500/w47.jpg,https://image.tmdb.org/t/p/w500/w47.jpg,https://www.amazon.in/s?k=Brahmastra+Part+One+Shiva+movie+poster
+108,Raees,Crime,A bootlegger rises against political and police power,https://image.tmdb.org/t/p/w500/w48.jpg,https://image.tmdb.org/t/p/w500/w48.jpg,https://www.amazon.in/s?k=Raees+movie+poster
+109,Special 26,Thriller,Con artists pose as CBI officers for heists,https://image.tmdb.org/t/p/w500/w49.jpg,https://image.tmdb.org/t/p/w500/w49.jpg,https://www.amazon.in/s?k=Special+26+movie+poster
+110,A Wednesday,Thriller,A common man challenges the system in one day,https://image.tmdb.org/t/p/w500/w50.jpg,https://image.tmdb.org/t/p/w500/w50.jpg,https://www.amazon.in/s?k=A+Wednesday+movie+poster

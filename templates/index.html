@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommender</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <header class="hero premium">
+        <nav class="top-nav">
+            <h1>🎬 CineMatch</h1>
+            <span> Movie Recommender</span>
+        </nav>
+        <h2>Your Perfect Film, Found by AI</h2>
+        <p>Tell us your mood and preference, and we will suggest movies engineered for you.</p>
+    </header>
+
+    <section class="control-panel">
+        <form method="get" id="prefForm">
+            <h3>Set your current mood</h3>
+            <p>How are you feeling tonight?</p>
+            <div class="mood-chip-wrap">
+                {% for mood in moods %}
+                <label class="mood-chip">
+                    <input type="radio" name="mood" value="{{ mood }}" {% if selected_mood == mood %}checked{% endif %}>
+                    <span>{{ mood.title() }}</span>
+                </label>
+                {% endfor %}
+            </div>
+
+            <h3>Era preference</h3>
+            <input id="eraSlider" type="range" min="0" max="2" step="1">
+            <input type="hidden" name="era" id="eraValue" value="{{ selected_era if selected_era else 'mixed' }}">
+            <div class="range-labels">
+                <span>Classic</span>
+                <strong id="eraLabel">Mixed</strong>
+                <span>Recent</span>
+            </div>
+
+            <h3>Film length</h3>
+            <input id="lengthSlider" type="range" min="0" max="2" step="1">
+            <input type="hidden" name="length" id="lengthValue" value="{{ selected_length if selected_length else 'any' }}">
+            <div class="range-labels">
+                <span>Short</span>
+                <strong id="lengthLabel">Any length</strong>
+                <span>Long</span>
+            </div>
+
+            <div class="panel-actions">
+                <button type="submit">Next →</button>
+                <a href="/?view=all" class="secondary-btn">Show All Movies</a>
+                <a href="/" class="secondary-btn">Reset</a>
+            </div>
+        </form>
+        {% if show_all %}
+        <div class="search-wrap">
+            <input id="movieSearch" type="text" placeholder="Search all movies...">
+        </div>
+        {% elif mood_movies and selected_mood %}
+        <div class="search-wrap">
+            <input id="movieSearch" type="text" placeholder="Search recommended movies...">
+        </div>
+        {% endif %}
+    </section>
+
+    {% if behavior_movies %}
+    <section class="mood-section">
+        <h2>Recommended For You</h2>
+        <p class="section-subtitle">Based on your recent viewing behavior</p>
+        <div class="container">
+            {% for movie in behavior_movies %}
+            <a class="card-link movie-item track-link" data-track-title="{{ movie.title }}" data-title="{{ movie.title|lower }}" data-genre="{{ movie.genre|lower }}" href="{{ url_for('movie_detail', title=movie.title) }}">
+                <article class="card">
+                    <img src="{{ movie.poster }}" alt="{{ movie.title }} poster"
+                         onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+                    <div class="card-content">
+                        <h3>{{ movie.title }}</h3>
+                        <p class="genre">{{ movie.genre }}</p>
+                        <p class="rating">⭐ {{ movie.rating }}</p>
+                        <span class="button-like">View Details</span>
+                    </div>
+                </article>
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    {% if show_all and all_movies %}
+    <section class="mood-section">
+        <h2>All Movies Available on This Site</h2>
+        <p class="section-subtitle">Browse the full catalog in one place</p>
+        <div class="container">
+            {% for movie in all_movies %}
+            <a class="card-link movie-item track-link" data-track-title="{{ movie.title }}" data-title="{{ movie.title|lower }}" data-genre="{{ movie.genre|lower }}" href="{{ url_for('movie_detail', title=movie.title) }}">
+                <article class="card">
+                    <img src="{{ movie.poster }}" alt="{{ movie.title }} poster"
+                         onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+                    <div class="card-content">
+                        <h3>{{ movie.title }}</h3>
+                        <p class="genre">{{ movie.genre }}</p>
+                        <p class="rating">⭐ {{ movie.rating }}</p>
+                        <span class="button-like">View Details</span>
+                    </div>
+                </article>
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% elif mood_movies and selected_mood %}
+    <section class="mood-section">
+        <h2>{{ selected_mood.title() }} Mood Picks</h2>
+        <p class="section-subtitle">Curated picks aligned with your mood and preferences</p>
+        <div class="container">
+            {% for movie in mood_movies %}
+            <a class="card-link movie-item track-link" data-track-title="{{ movie.title }}" data-title="{{ movie.title|lower }}" data-genre="{{ movie.genre|lower }}" href="{{ url_for('movie_detail', title=movie.title) }}">
+                <article class="card">
+                    <img src="{{ movie.poster }}" alt="{{ movie.title }} poster"
+                         onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+                    <div class="card-content">
+                        <h3>{{ movie.title }}</h3>
+                        <p class="genre">{{ movie.genre }}</p>
+                        <p class="rating">⭐ {{ movie.rating }}</p>
+                        <span class="button-like">View Details</span>
+                    </div>
+                </article>
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% else %}
+    <section class="mood-section">
+        <h2>Select your mood to get recommendations</h2>
+        <p class="section-subtitle">Pick a mood, set your vibe, and discover your next watch</p>
+    </section>
+    {% endif %}
+
+    <button id="chatFab" class="chat-fab" title="Open AI Chat">🤖</button>
+    <section id="chatPopup" class="control-panel chatbot-panel chatbot-popup hidden">
+        <div class="chat-popup-header">
+            <h3>Movie Chatbot</h3>
+            <button type="button" id="chatCloseBtn" class="chat-close-btn">×</button>
+        </div>
+        <p>Ask for movies by mood, genre, title, or "top movies".</p>
+        <div id="chatMessages" class="chat-messages">
+            <div class="chat-bubble bot">Hi! Ask me: "happy movies" or "action movies".</div>
+        </div>
+        <div class="chat-input-row">
+            <input id="chatInput" type="text" placeholder="Type your message...">
+            <button type="button" id="chatSendBtn">Send</button>
+        </div>
+    </section>
+
+    <script>
+        const eraMap = ["classic", "mixed", "recent"];
+        const eraTextMap = { classic: "Classic", mixed: "Mixed", recent: "Recent" };
+        const lengthMap = ["short", "any", "long"];
+        const lengthTextMap = { short: "Short", any: "Any length", long: "Long" };
+
+        const eraSlider = document.getElementById("eraSlider");
+        const lengthSlider = document.getElementById("lengthSlider");
+        const eraValue = document.getElementById("eraValue");
+        const lengthValue = document.getElementById("lengthValue");
+        const eraLabel = document.getElementById("eraLabel");
+        const lengthLabel = document.getElementById("lengthLabel");
+
+        const initialEra = eraMap.indexOf(eraValue.value) >= 0 ? eraMap.indexOf(eraValue.value) : 1;
+        const initialLength = lengthMap.indexOf(lengthValue.value) >= 0 ? lengthMap.indexOf(lengthValue.value) : 1;
+
+        eraSlider.value = initialEra;
+        lengthSlider.value = initialLength;
+        eraLabel.textContent = eraTextMap[eraMap[initialEra]];
+        lengthLabel.textContent = lengthTextMap[lengthMap[initialLength]];
+
+        eraSlider.addEventListener("input", function () {
+            const val = eraMap[Number(this.value)];
+            eraValue.value = val;
+            eraLabel.textContent = eraTextMap[val];
+        });
+
+        lengthSlider.addEventListener("input", function () {
+            const val = lengthMap[Number(this.value)];
+            lengthValue.value = val;
+            lengthLabel.textContent = lengthTextMap[val];
+        });
+
+        const input = document.getElementById("movieSearch");
+        const movies = document.querySelectorAll(".movie-item");
+
+        if (input) {
+            input.addEventListener("input", function () {
+                const query = this.value.trim().toLowerCase();
+                movies.forEach((item) => {
+                    const title = item.dataset.title || "";
+                    const genre = item.dataset.genre || "";
+                    const show = title.includes(query) || genre.includes(query);
+                    item.style.display = show ? "block" : "none";
+                });
+            });
+        }
+
+        const chatMessages = document.getElementById("chatMessages");
+        const chatInput = document.getElementById("chatInput");
+        const chatSendBtn = document.getElementById("chatSendBtn");
+        const chatFab = document.getElementById("chatFab");
+        const chatPopup = document.getElementById("chatPopup");
+        const chatCloseBtn = document.getElementById("chatCloseBtn");
+
+        function trackMovie(title) {
+            if (!title) return;
+            fetch("/track", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ title }),
+            }).catch(() => {});
+        }
+
+        document.querySelectorAll(".track-link").forEach((link) => {
+            link.addEventListener("click", function () {
+                trackMovie(this.dataset.trackTitle || "");
+            });
+        });
+
+        function appendMessage(text, role = "bot") {
+            const bubble = document.createElement("div");
+            bubble.className = `chat-bubble ${role}`;
+            bubble.textContent = text;
+            chatMessages.appendChild(bubble);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function appendMovieCards(moviesList) {
+            if (!moviesList || !moviesList.length) {
+                return;
+            }
+            const wrapper = document.createElement("div");
+            wrapper.className = "chat-movie-grid";
+            moviesList.forEach((movie) => {
+                const card = document.createElement("a");
+                card.className = "chat-mini-card";
+                card.href = `/movie/${encodeURIComponent(movie.title)}`;
+                card.innerHTML = `
+                    <img src="${movie.poster}" alt="${movie.title} poster" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450?text=Poster+Unavailable';">
+                    <span>${movie.title}</span>
+                `;
+                wrapper.appendChild(card);
+            });
+            chatMessages.appendChild(wrapper);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        async function sendChatMessage() {
+            const message = (chatInput.value || "").trim();
+            if (!message) {
+                return;
+            }
+            appendMessage(message, "user");
+            chatInput.value = "";
+
+            try {
+                const res = await fetch("/chat", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ message }),
+                });
+                const data = await res.json();
+                appendMessage(data.reply || "Try another query.", "bot");
+                appendMovieCards(data.movies || []);
+            } catch (e) {
+                appendMessage("Chat is temporarily unavailable. Please try again.", "bot");
+            }
+        }
+
+        chatSendBtn.addEventListener("click", sendChatMessage);
+        chatInput.addEventListener("keydown", function (event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                sendChatMessage();
+            }
+        });
+
+        chatFab.addEventListener("click", function () {
+            chatPopup.classList.remove("hidden");
+            chatInput.focus();
+        });
+
+        chatCloseBtn.addEventListener("click", function () {
+            chatPopup.classList.add("hidden");
+        });
+
+    </script>
+</body>
+</html>
